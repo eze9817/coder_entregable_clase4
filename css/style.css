@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montenegrin+Gothic+One&display=swap');
+
+/*----------------------generales----------------------------*/
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+h1 {
+    color: #de3271d8;
+    font-size: 1.5rem;
+}
+
+h2,
+h3 {
+    color: #de3271d8;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h4{
+    font-size: 1.2rem;
+}
+
+p {
+
+    display: inline-block;
+}
+
+main section div ul p {
+    color: white;
+    background-color: #d8a7b1;
+    padding: 4px 8px;
+}
+
+
+/*----------------------header-------------------------------*/
+header,
+footer {
+    padding: 20px;
+    color: black;
+    background-color: #f2aeae;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    
+    padding: 20px;
+
+}
+
+
+/*------------------------main---------------------------------*/
+body {
+    background-color: #f0c3c3;
+    font-family: "Inter", sans-serif;
+
+}
+
+.corporales {
+    background-color: #f9dce2;
+}
+
+/*------------------------footer---------------------------------*/
+
+
+/* -----barra de navegacion---------------- */
+ nav {
+    display: flex;
+    align-items: end;
+} 
+  /* .navbar {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 1rem;
+
+}   */
+
+
+/* aliniacion del h1 */
+ .titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} 
+
+.menu-nav {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+   
+    
+}
+
+/* --------------logo------------------------- */
+.logo-img {
+    display: flex;
+    max-width: 150px;
+    border-radius: 2rem;
+
+}
+
+/* aliniacion de imgaen y texto del index */
+.cont-depi,
+.cont-facial,
+.cont-qsomos,
+.cont-nmision  {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 2rem;
+    border-radius: 16px;
+    border-style: dashed;
+}
+
+
+
+.contenedor2 {
+    display: flex;
+    padding: 20px;
+    
+}
+
+
+
+.texto-depi,
+.texto-facial,
+.text-mision,
+.text-somos{
+    font-size: 1.1rem;
+    min-height: 200px;
+    gap: 10px;
+}
+
+
+
+.comentarios{
+    font-size: 1;
+    max-width: 500px;
+
+}
+
+
+
+
+
+footer ul {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.imgs {
+    display: flex;
+    max-width:  100%;
+    height: auto;
+    border-radius: 16px;
+}
+
+.secvalores{
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.titvalor{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.valoreslista{
+    font-weight: 800;
+}
+
+
+
+
+/* @media querie tablet */
+@media (min-width: 700px) {
+    .grid-eje {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        
+
+
+    }
+
+    .menu-nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+   
+
+}
+
+
+
+
+
+
+/* @media querie desktop */
+@media (min-width: 1024px){
+    .grid-eje {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+   
+
+
+}
